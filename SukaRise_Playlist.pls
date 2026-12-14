@@ -1,0 +1,27 @@
+[playlist]
+File1=AUD-20261214-WA0085.mp3
+Title1=Track 1
+Length1=-1
+File2=AUD-20261214-WA0086.mp3
+Title2=Track 2
+Length2=-1
+File3=AUD-20261214-WA0077.mp3
+Title3=Track 3
+Length3=-1
+File4=AUD-20261214-WA0072.mp3
+Title4=Track 4
+Length4=-1
+File5=AUD-20261214-WA0074.mp3
+Title5=Track 5
+Length5=-1
+File6=AUD-20261214-WA0068.mp3
+Title6=Track 6
+Length6=-1
+File7=AUD-20261214-WA0070.mp3
+Title7=Track 7
+Length7=-1
+File8=AUD-20261214-WA0079.mp3
+Title8=Track 8
+Length8=-1
+NumberOfEntries=8
+Version=2
